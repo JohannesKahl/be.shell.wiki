@@ -15,8 +15,8 @@ For example:
  - **Themes/Vertex/style.css** the main stylesheet 
  - **Themes/Vertex/style.css.d/*.css** furhter stylesheets 
  - **Themes/Vertex/extra** contains goodies such as colors scheme files for apps
- - **Themes/Vertex/PANEL_NAME** a directory with png icons, used to override system icons for all the applets within the panel
- - **Themes/Vertex/PANEL_NAME/APPLET_ID** same as above, used to provide icons for the specific applet within the panel
+ - **Themes/Vertex/PANEL_ID/** a directory with png icons, used to override system icons for all the applets within the panel
+ - **Themes/Vertex/PANEL_ID/APPLET_ID/** same as above, used to provide icons for the specific applet within the panel
 
 This is the structure expected by the provided [be.installer](https://github.com/Hombremaledicto/be.shell/blob/master/be.installer) script, in order to garantuee order between files and a quick installation of our presets on any GNU Linux distribution.
 ***
