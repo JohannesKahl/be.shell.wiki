@@ -25,4 +25,4 @@ In the same directory, create a plasmashell.desktop file with this content:
 For kcmshell4, you can obviate with menu entries or Exec commands in buttons....Or just calling kcmshell4 module_name from be.run ;)  
 While as for systemsettings, you can create a symlink to workaround the issue:
 
-    sudo ln -s /usr/bin/systemsettings5 /usr/bin/systemsettings
+        sudo ln -s /usr/bin/systemsettings5 /usr/bin/systemsettings
