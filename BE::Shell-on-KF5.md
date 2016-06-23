@@ -1,5 +1,3 @@
-**This page is subject to frequent changes due to the WIP stage of BE::Shell port to kf5. The developer of BE::Shell is still working on the kf5 version so this would be a summary of little tips and issues you probably will encounter if you choose to use the current version of BE::Shell from within a Plasma5 session**
-
 ## Starting the shell
 To start BE::Shell on kf5 you have to use the following command instead of the one you can find into the wiki.
 
@@ -28,8 +26,3 @@ For kcmshell4, you can obviate with menu entries or Exec commands in buttons....
 While as for systemsettings, you can create a symlink to workaround the issue:
 
     sudo ln -s /usr/bin/systemsettings5 /usr/bin/systemsettings
-
-
-* Some KF5 based application might get freezed after attempting to open their dialog windows. So far, the issue has been noticed with kate 'open file' & 'save as' dialogs. 
-**We are not sure if that's a BE::Shell problem or a kate issue, but probably it's the first one**  
-
