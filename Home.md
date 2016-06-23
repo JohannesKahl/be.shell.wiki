@@ -10,13 +10,13 @@ As you may already know, BE::Shell presets are split into two major components:
 In this repository all the config files are named after their theme, which is located under the Themes dir.
 For example:
 
-- Config/Vertex.conf is the config for the Vertex preset
-- Themes/Vertex is the theme folder for the Vertex config
- - Themes/Vertex/style.css the main stylesheet 
- - Themes/Vertex/style.css.d/*.css furhter stylesheets 
- - Themes/Vertex/extra contains goodies such as colors scheme files for apps
- - Themes/Vertex/PANEL_NAME a directory with png icons, used to override system icons for all the applets within the panel
- - Themes/Vertex/PANLE_NAME/APPLET_ID same as above, used to provide icons for the specific applet within the panel
+- **Config/Vertex.conf** is the config for the Vertex preset
+- **Themes/Vertex** is the theme folder for the Vertex config
+ - **Themes/Vertex/style.css** the main stylesheet 
+ - **Themes/Vertex/style.css.d/*.css** furhter stylesheets 
+ - **Themes/Vertex/extra** contains goodies such as colors scheme files for apps
+ - **Themes/Vertex/PANEL_NAME** a directory with png icons, used to override system icons for all the applets within the panel
+ - **Themes/Vertex/PANLE_NAME/APPLET_ID** same as above, used to provide icons for the specific applet within the panel
 
 This is the structure expected by the provided [be.installer](https://github.com/Hombremaledicto/be.shell/blob/master/be.installer) script, in order to garantuee order between files and a quick installation of our presets on any GNU Linux distribution.
 ***
