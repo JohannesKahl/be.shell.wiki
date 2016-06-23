@@ -5,7 +5,7 @@ Unity-Like dark theme using [BE--Tray icons](http://be-desk.deviantart.com/art/B
 The suite is inspired by [Vertex GTK](http://horst3180.deviantart.com/art/Vertex-Theme-470663601).
 
 
-![Vertex preview](https://lh5.googleusercontent.com/-h83zA_HCRVQ/VGYMxGGvQOI/AAAAAAAAC7I/eNZRGMB8qW4/w1058-h595-no/schermata662.png "Vertex")
+![Vertex preview](https://raw.githubusercontent.com/Hombremaledicto/be.shell/master/Pictures/Vertex.png "Vertex")
 
 Dynamo
 ======
