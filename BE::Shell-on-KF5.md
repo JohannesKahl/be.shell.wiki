@@ -19,7 +19,7 @@ In the same directory, create a plasmashell.desktop file with this content:
 
 ## Known Issues
 
-* The systray doesn't work on kf5 for most of the apps, others might function as expected(e.g. nm-applet). This is a [known issue](http://blog.martin-graesslin.com/blog/2014/06/where-are-my-systray-icons/) in Plasma5. 
+* The systray doesn't work for Qt5 applications, while others should work as expected. This is a [known issue](http://blog.martin-graesslin.com/blog/2014/06/where-are-my-systray-icons/) since Qt officially dropped xembed support. 
 
 * the system settings/kcm shortcuts from BE::Config (the menu that appears by right-clicking the desktop) doesn't work because it tries to execute the _systemsettings_ command instead of _systemsettings5_ (the default command in KF5) and to invoke kcmshell4 modules (kcmshell5 on KF5). This cannot be fixed because it's hard-coded in BE::Shell.  
 For kcmshell4, you can obviate with menu entries or Exec commands in buttons....Or just calling kcmshell4 module_name from be.run ;)  
